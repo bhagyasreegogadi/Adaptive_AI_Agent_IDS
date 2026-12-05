@@ -1,0 +1,9 @@
+# Suggested setup, not a historical lock. Run from the repository root.
+name: unsw-agentic-ids
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - pip
+  - pip:
+      - -r requirements.txt

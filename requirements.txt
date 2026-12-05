@@ -1,0 +1,28 @@
+# Setup specification, not a recovered historical environment lock.
+# Saved-table comparison dependencies:
+numpy
+pandas
+scikit-learn
+statsmodels
+matplotlib
+kagglehub
+Jinja2
+
+# Detector training and Qwen inference:
+# The saved XGBoost model records writer version 3.4.1.
+xgboost==3.4.1
+torch
+# Suggested API compatibility range, not a verified historical version.
+transformers>=4.37,<5
+accelerate
+huggingface-hub
+safetensors
+tqdm
+
+# Optional; install separately only when needed:
+# pyarrow                  # Parquet datasets; unnecessary for CSV inputs
+# bitsandbytes             # LOAD_IN_4BIT=True; historical default is False
+# ipython                  # Rich notebook display; console fallback exists
+# jupyterlab               # Local notebook interface
+# ipykernel                # Local notebook kernel
+# black==25.1.0            # Development formatting, line length 100
