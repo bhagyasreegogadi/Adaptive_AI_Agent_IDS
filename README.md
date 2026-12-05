@@ -294,7 +294,7 @@ Experiment 1 generates the following directories:
 
 ### Baseline Comparison Outputs
 
-Experiment 2 generates the following tables in CSV and LaTeX formats:
+Experiment 2 generates the following tables:
 
 - `main_comparison`
 - `significance_vs_proposed`
