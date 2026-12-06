@@ -17,10 +17,10 @@ This approach reduces the computational overhead of using an LLM for every netwo
 
 | File or Directory | Description |
 | --- | --- |
-| `01_agentic_ids.py` | Trains the four detectors, calibrates predictions, and evaluates six agent variants. |
-| `02_baseline_comparison.py` | Evaluates baseline methods and generates comparison tables and figures. |
-| `03_zero_day_evaluation.py` | Evaluates detection performance on previously unseen attack categories. |
-| `04_structural_ablation.py` | Evaluates the contribution of individual system components using saved model checkpoints. |
+| `01_agentic_ids.ipynb` | Trains the four detectors, calibrates predictions, and evaluates six agent variants. |
+| `02_baseline_comparison.ipynb` | Evaluates baseline methods and generates comparison tables and figures. |
+| `03_zero_day_evaluation.ipynb` | Evaluates detection performance on previously unseen attack categories. |
+| `04_structural_ablation.ipynb` | Evaluates the contribution of individual system components using saved model checkpoints. |
 | `outputs/run4/` | Contains saved models, results, and figures. |
 | `environment.yml` | Conda environment configuration. |
 | `requirements.txt` | Python dependencies. |
