@@ -8,8 +8,8 @@ The proposed approach uses XGBoost, CNN, LSTM, Transformer, and Qwen2.5-7B-Instr
 
 The proposed system follows a two-stage detection approach:
 
-1. **Fast Path:** Four trained detectors (XGBoost, CNN, LSTM, and Transformer) analyze network traffic. When the calibrated XGBoost prediction is sufficiently confident, the flow is classified directly.
-2. **Agent Path:** Uncertain flows are forwarded to the Qwen2.5-7B-Instruct agent. The agent uses detector predictions, historical labeled flows, and detector reliability scores to make the final classification.
+- **Fast Path:** Four trained detectors (XGBoost, CNN, LSTM, and Transformer) analyze network traffic. When the calibrated XGBoost prediction is sufficiently confident, the flow is classified directly.
+- **Agent Path:** Uncertain flows are forwarded to the Qwen2.5-7B-Instruct agent. The agent uses detector predictions, historical labeled flows, and detector reliability scores to make the final classification.
 
 This approach reduces the computational overhead of using an LLM for every network flow.
 
